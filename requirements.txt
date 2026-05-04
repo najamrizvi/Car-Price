@@ -1,0 +1,7 @@
+# Requirements for Car Price AI
+# Inferred from `app.py` imports. These are minimal versions known to work together.
+streamlit>=1.20.0
+pandas>=1.5.0
+numpy>=1.24.0
+plotly>=5.10.0
+scikit-learn>=1.2.0
